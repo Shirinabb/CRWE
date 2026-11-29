@@ -4,7 +4,7 @@ Code accompanying the Renewable Energy paper (title: [INSERT TITLE]).
 Targets: DEMAND, NET_LOAD, share_RE_dem. Regions: NSW1, SA1. Horizons: 24, 168, 720 h.
 
 ## Data
-Raw data (AEMO demand, ECMWF weather) are not redistributed here. Obtain them from the providers under their own terms.
+Raw data (AEMO demand, AEMO Market  weather) are not redistributed here. Obtain them from the providers under their own terms.
 The base-model forecasts (Ridge, LightGBM, XGBoost) used for the tables are the `predictions.csv` files in `predictions/`.
 Columns: `y_true, pred_ridge, pred_lgbm, pred_xgb`.
 
