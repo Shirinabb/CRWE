@@ -18,7 +18,6 @@ Run from this folder. `<dir>` is the folder that contains `Output03_*/REGION/*_h
 
 ```
 # 1. Each predictions.csv must also exist as predictions_plus.csv (the baseline scripts write to it)
-#    Windows: copy predictions.csv predictions_plus.csv   |   Linux/macOS: cp predictions.csv predictions_plus.csv
 python add_baselines.py <dir>               # EqualWeight, best-validation, InvMAE, Stacking
 python add_adaptive.py <dir>                # Hedge, Fixed Share
 python rollopt_eval.py <dir> ro.csv         # CRWE; writes predictions_rollopt.csv (needed next)
