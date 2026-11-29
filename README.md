@@ -1,6 +1,6 @@
 # CRWE: Causal Rolling-Window Ensemble for Electricity Forecasting
 
-Code accompanying the Renewable Energy paper (title: [INSERT TITLE]).
+Code accompanying the Renewable Energy paper (title: Causality-Preserving Adaptive Ensemble Weighting for Energy Forecasting).
 Targets: DEMAND, NET_LOAD, share_RE_dem. Regions: NSW1, SA1. Horizons: 24, 168, 720 h.
 
 ## Data
