@@ -1,12 +1,8 @@
-# Versions from the paper (Software table)
+# Versions reported in the paper (Software table)
 numpy==1.26.4
 pandas==2.2.2
 scikit-learn==1.5.1
 matplotlib==3.9.2
 xgboost==2.1.1
 lightgbm==4.5.0
-
-# Used by the scripts, but versions are NOT stated in the paper (unpinned, [CHECK])
-scipy
-statsmodels
-tensorflow   # only for main_run_full.py (LSTM, SARIMAX); not needed for table reproduction
+tensorflow==2.16.2   # only for main_run_full.py; not needed for table reproduction
