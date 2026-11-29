@@ -4,7 +4,7 @@ Columns added (all causal, weights at row i use only errors of rows <= i-h):
   pred_bestval  : base model with lowest MAE on validation part (fixed)
   pred_hedge    : Hedge / exponential weights (adaptive)
   pred_stack    : non-negative linear stacking fit on validation (fixed)
-eta for Hedge / Fixed Share is chosen from {0.5,1,2,5} by VALIDATION MAE only (first 15% of rows).
+eta for Hedge / Fixed Share is chosen from {0.5,1,2,5} by VALIDATION MAE only (first 40% of rows).
 Usage: python add_baselines.py <run_dir>   (e.g. FINAL2/Output03_DEMAND); processes every REGION/TARGET_hH/predictions_plus.csv
 """
 import sys, os, glob, numpy as np, pandas as pd
