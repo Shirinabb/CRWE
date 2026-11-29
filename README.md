@@ -4,7 +4,7 @@ Code accompanying the Renewable Energy paper (title: [INSERT TITLE]).
 Targets: DEMAND, NET_LOAD, share_RE_dem. Regions: NSW1, SA1. Horizons: 24, 168, 720 h.
 
 ## Data
-Raw data (AEMO demand, ECMWF weather) are not redistributed here. Obtain them from the providers under their own terms.
+Raw data (AEMO demand, NetLoad and SHARE_RE) are not redistributed here. Obtain them from the providers under their own terms.
 The base-model forecasts (Ridge, LightGBM, XGBoost) used for the tables are the `predictions.csv` files, one per `Output03_<TARGET>/<REGION>/<TARGET>_h<H>/`.
 Columns: `time, y_true, pred_ridge, pred_lgbm, pred_xgb, pred_ensemble`.
 `pred_ensemble` is the earlier OSGE ensemble (EMA losses, softmax weights, beta = 6.0, alpha = 0.10); it is the OSGE comparator in the tables, not CRWE.
@@ -12,7 +12,7 @@ Columns: `time, y_true, pred_ridge, pred_lgbm, pred_xgb, pred_ensemble`.
 ## Environment
 Versions from the paper: numpy 1.26.4, pandas 2.2.2, scikit-learn 1.5.1, matplotlib 3.9.2, xgboost 2.1.1, lightgbm 4.5.0.
 Install: `pip install -r requirements.txt`
-Python version: [INSERT]
+
 
 ## Step 0: base-model forecasts
 `run_soft_ensemble.py` trains Ridge, LightGBM and XGBoost (70/15/15 time split) and writes `predictions.csv`, `summary_metrics.csv` and `ALL_summary_metrics.csv` per target.
@@ -56,5 +56,3 @@ CRWE: at each origin, weights of the three base models are convex and lie on a 0
 Weights minimise MAE over past labels with index < t − h. Weights are refreshed every 168 h. Base models are fixed.
 Validation: first 40% of each series for selection; metrics on the last 60%.
 
-## License
-Code: [CHOOSE LICENSE]. Data remain under AEMO and ECMWF terms.
