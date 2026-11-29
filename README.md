@@ -43,5 +43,3 @@ CRWE: at each origin, weights of the three base models are convex and lie on a 0
 Weights minimise MAE over past labels with index < t − h. Weights are refreshed every 168 h. Base models are fixed.
 Validation: first 40% of each series for selection; metrics on the last 60%.
 
-## License
-Code: [CHOOSE LICENSE]. Data remain under AEMO and ECMWF terms.
