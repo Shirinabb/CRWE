@@ -1,6 +1,6 @@
 # CRWE: Causal Rolling-Window Ensemble for Electricity Forecasting
 
-Code accompanying the Renewable Energy paper (title: [INSERT TITLE]).
+Code accompanying the CRWE Paper (Submitted on engineering applications in AI on june 2026/ revised on November 2026/ under Review/ Authors : Shirin Abbasi/Bahareh Rezazadeh/ Amir Masoud Rahmani).
 Targets: DEMAND, NET_LOAD, share_RE_dem. Regions: NSW1, SA1. Horizons: 24, 168, 720 h.
 
 ## Data
