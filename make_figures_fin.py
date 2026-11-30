@@ -1,5 +1,5 @@
 """All paper figures + extras from FINAL3.
-Usage: python make_figures_final.py --final FINAL3 --out FINAL3/paper_figs
+
 Needs predictions_plus.csv (add_baselines/add_adaptive) and predictions_rollopt.csv (rollopt_eval_all)."""
 import argparse, os
 import numpy as np, pandas as pd
