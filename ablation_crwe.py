@@ -1,4 +1,4 @@
-"""Ablation of CRWE. Usage: python ablation_crwe.py FINAL3 [out.csv]
+"""Ablation of CRWE. Usage: python ablation_crwe.py 
 Variants (all: window picked on first VAL=40%, gain on remaining 60% vs validation-selected best base):
  full            default CRWE (MAE objective, simplex grid 0.1, STEP 168, window by validation)
  fixed_720/2160/8760/all   no window selection, one fixed window
